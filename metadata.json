@@ -1,0 +1,5 @@
+{
+  "name": "Robô Recrutador com IA",
+  "description": "Uma aplicação que utiliza IA para analisar a compatibilidade entre uma vaga de emprego e um currículo, fornecendo uma nota, habilidades em comum e sugestões de melhoria.",
+  "requestFramePermissions": []
+}
